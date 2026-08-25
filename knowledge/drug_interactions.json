@@ -1,0 +1,86 @@
+{
+  "warfarin+aspirin": {
+    "drugs": ["warfarin", "aspirin"],
+    "severity": "major",
+    "effect": "Significantly increased bleeding risk.",
+    "mechanism": "Additive anticoagulant and antiplatelet effects.",
+    "action": "Only combine under direct medical supervision with INR monitoring. Seek medical advice before co-use."
+  },
+  "warfarin+ibuprofen": {
+    "drugs": ["warfarin", "ibuprofen"],
+    "severity": "major",
+    "effect": "Increased bleeding risk and possible INR elevation.",
+    "mechanism": "NSAID antiplatelet effect plus GI mucosal injury, combined with anticoagulation.",
+    "action": "Avoid combination. Prefer paracetamol/acetaminophen for pain; consult a doctor."
+  },
+  "ssri+tramadol": {
+    "drugs": ["fluoxetine", "sertraline", "paroxetine", "citalopram", "escitalopram", "tramadol"],
+    "severity": "major",
+    "effect": "Serotonin syndrome risk: agitation, fever, tremor, clonus.",
+    "mechanism": "Additive serotonergic activity.",
+    "action": "Avoid or use only with close medical supervision. Seek urgent care if symptoms appear."
+  },
+  "methotrexate+ibuprofen": {
+    "drugs": ["methotrexate", "ibuprofen"],
+    "severity": "major",
+    "effect": "Methotrexate toxicity: bone marrow suppression, kidney injury.",
+    "mechanism": "NSAIDs reduce renal clearance of methotrexate.",
+    "action": "Avoid combination, especially at oncology doses. Consult prescribing doctor."
+  },
+  "simvastatin+clarithromycin": {
+    "drugs": ["simvastatin", "clarithromycin"],
+    "severity": "major",
+    "effect": "Rhabdomyolysis risk: severe muscle pain, dark urine, kidney failure.",
+    "mechanism": "CYP3A4 inhibition raises statin levels.",
+    "action": "Statin usually paused during clarithromycin course — confirm with doctor or pharmacist."
+  },
+  "sildenafil+nitrates": {
+    "drugs": ["sildenafil", "tadalafil", "nitroglycerin", "isosorbide"],
+    "severity": "contraindicated",
+    "effect": "Severe, potentially fatal drop in blood pressure.",
+    "mechanism": "Additive vasodilation via nitric oxide pathway.",
+    "action": "Never combine. Emergency clinicians must be told about sildenafil use before nitrate treatment."
+  },
+  "metformin+contrast_dye": {
+    "drugs": ["metformin", "iodinated contrast"],
+    "severity": "moderate",
+    "effect": "Lactic acidosis risk if contrast-induced kidney injury occurs.",
+    "mechanism": "Impaired renal clearance of metformin.",
+    "action": "Metformin typically withheld around contrast procedures per clinician instruction."
+  },
+  "ace_inhibitor+potassium": {
+    "drugs": ["lisinopril", "ramipril", "enalapril", "potassium chloride", "spironolactone"],
+    "severity": "moderate",
+    "effect": "Hyperkalemia: dangerous heart rhythm disturbances.",
+    "mechanism": "Additive potassium retention.",
+    "action": "Requires potassium monitoring. Do not start supplements without medical advice."
+  },
+  "digoxin+amiodarone": {
+    "drugs": ["digoxin", "amiodarone"],
+    "severity": "major",
+    "effect": "Digoxin toxicity: nausea, visual changes, arrhythmias.",
+    "mechanism": "Amiodarone raises digoxin levels.",
+    "action": "Digoxin dose usually halved and levels monitored — must be doctor-directed."
+  },
+  "clopidogrel+omeprazole": {
+    "drugs": ["clopidogrel", "omeprazole"],
+    "severity": "moderate",
+    "effect": "Reduced clopidogrel effectiveness, higher clot risk.",
+    "mechanism": "CYP2C19 inhibition blocks clopidogrel activation.",
+    "action": "Pantoprazole often preferred as alternative — ask doctor or pharmacist."
+  },
+  "lithium+ibuprofen": {
+    "drugs": ["lithium", "ibuprofen"],
+    "severity": "major",
+    "effect": "Lithium toxicity: tremor, confusion, vomiting.",
+    "mechanism": "NSAIDs reduce renal lithium clearance.",
+    "action": "Avoid NSAIDs; paracetamol/acetaminophen preferred. Consult doctor."
+  },
+  "maoi+tyramine_foods": {
+    "drugs": ["phenelzine", "tranylcypromine", "tyramine-rich foods"],
+    "severity": "major",
+    "effect": "Hypertensive crisis: sudden severe headache, high blood pressure.",
+    "mechanism": "Tyramine accumulation with MAO inhibition.",
+    "action": "Avoid aged cheese, cured meats, fermented foods. Emergency care if sudden severe headache."
+  }
+}

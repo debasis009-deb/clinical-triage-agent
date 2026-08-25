@@ -1,0 +1,165 @@
+{
+  "chest_pain": {
+    "canonical_name": "Chest pain",
+    "aliases": ["chest pain", "chest tightness", "chest pressure", "heart pain"],
+    "default_severity": "emergency",
+    "red_flags": [
+      "Pain radiating to arm, jaw, or back",
+      "Shortness of breath",
+      "Sweating, nausea, or dizziness",
+      "Sudden tearing sensation",
+      "History of heart disease"
+    ],
+    "recommended_care": "Call emergency services immediately. Do not wait.",
+    "notes": "Always treat as potential cardiac event until ruled out by a clinician."
+  },
+  "difficulty_breathing": {
+    "canonical_name": "Difficulty breathing",
+    "aliases": ["difficulty breathing", "shortness of breath", "dyspnea", "cant breathe", "wheezing"],
+    "default_severity": "emergency",
+    "red_flags": [
+      "Blue lips or fingertips",
+      "Inability to speak full sentences",
+      "Stridor or gasping",
+      "Sudden onset with swelling of face/tongue"
+    ],
+    "recommended_care": "Emergency department now. If allergic reaction suspected, use epinephrine auto-injector if available.",
+    "notes": "Airway compromise is time-critical."
+  },
+  "severe_bleeding": {
+    "canonical_name": "Severe bleeding",
+    "aliases": ["severe bleeding", "heavy bleeding", "hemorrhage", "wont stop bleeding"],
+    "default_severity": "emergency",
+    "red_flags": [
+      "Blood spurting or flowing continuously",
+      "Soaking through bandages in minutes",
+      "Signs of shock: pale, cold, confused",
+      "Bleeding after amputation or deep wound"
+    ],
+    "recommended_care": "Apply firm direct pressure, elevate if possible, call emergency services.",
+    "notes": "Apply pressure before transport. Tourniquet only for limb hemorrhage uncontrolled by pressure."
+  },
+  "stroke_symptoms": {
+    "canonical_name": "Possible stroke",
+    "aliases": ["stroke", "face drooping", "slurred speech", "sudden weakness", "fast test"],
+    "default_severity": "emergency",
+    "red_flags": [
+      "Face drooping on one side",
+      "Arm weakness or drift",
+      "Slurred or strange speech",
+      "Sudden severe headache, vision loss, or loss of balance"
+    ],
+    "recommended_care": "Call emergency services immediately. Note the time symptoms started — critical for treatment.",
+    "notes": "Use FAST: Face, Arms, Speech, Time. Every minute counts."
+  },
+  "head_injury": {
+    "canonical_name": "Head injury",
+    "aliases": ["head injury", "hit my head", "concussion", "head trauma"],
+    "default_severity": "urgent",
+    "red_flags": [
+      "Loss of consciousness",
+      "Repeated vomiting",
+      "Confusion, drowsiness, or unequal pupils",
+      "Seizure after injury",
+      "Worsening headache",
+      "Blood or fluid from ears/nose"
+    ],
+    "recommended_care": "Emergency evaluation if any red flag present. Otherwise urgent same-day medical review.",
+    "notes": "Symptoms can be delayed. Someone should monitor the patient for 24 hours."
+  },
+  "abdominal_pain": {
+    "canonical_name": "Abdominal pain",
+    "aliases": ["abdominal pain", "stomach pain", "belly pain", "tummy ache"],
+    "default_severity": "semi_urgent",
+    "red_flags": [
+      "Sudden severe or rigid abdomen",
+      "Pain with fever and vomiting",
+      "Blood in stool or vomit",
+      "Pain localizing to lower right side",
+      "Pregnancy with abdominal pain or bleeding"
+    ],
+    "recommended_care": "Red flags: emergency department. Otherwise see a doctor within 24 hours if persistent.",
+    "notes": "Location, onset, and associated symptoms determine urgency."
+  },
+  "fever_adult": {
+    "canonical_name": "Fever (adult)",
+    "aliases": ["fever", "high temperature", "feeling hot", "chills"],
+    "default_severity": "non_urgent",
+    "red_flags": [
+      "Temperature above 39.4C / 103F",
+      "Stiff neck with headache and light sensitivity",
+      "Rash that does not fade under pressure",
+      "Confusion or difficulty breathing",
+      "Fever lasting more than 3 days"
+    ],
+    "recommended_care": "Rest, fluids, antipyretics. See a doctor if red flags or fever persists beyond 3 days.",
+    "notes": "Fever alone in adults is usually self-limiting; red flags change triage level."
+  },
+  "allergic_reaction": {
+    "canonical_name": "Allergic reaction",
+    "aliases": ["allergic reaction", "allergy", "hives", "anaphylaxis", "swelling after food"],
+    "default_severity": "urgent",
+    "red_flags": [
+      "Swelling of tongue, throat, or face",
+      "Difficulty breathing or wheezing",
+      "Widespread hives with dizziness",
+      "Rapid pulse or feeling of doom"
+    ],
+    "recommended_care": "Any breathing/swelling involvement: emergency services NOW (anaphylaxis). Mild skin-only: antihistamine and doctor review.",
+    "notes": "Anaphylaxis can escalate in minutes. Biphasic reactions can recur hours later."
+  },
+  "fracture_suspected": {
+    "canonical_name": "Suspected fracture",
+    "aliases": ["broken bone", "fracture", "deformity", "cant move limb"],
+    "default_severity": "urgent",
+    "red_flags": [
+      "Visible deformity or bone through skin",
+      "Numbness or coldness beyond injury",
+      "Spine, neck, pelvis, or hip involvement",
+      "Open wound over fracture site"
+    ],
+    "recommended_care": "Immobilize, do not realign. Emergency department for imaging. Open fracture or neurovascular signs: emergency services.",
+    "notes": "Never let patient walk on suspected lower-limb fracture."
+  },
+  "burn": {
+    "canonical_name": "Burn",
+    "aliases": ["burn", "scald", "burnt skin", "chemical burn", "electrical burn"],
+    "default_severity": "urgent",
+    "red_flags": [
+      "Larger than patient's palm",
+      "Face, hands, feet, genitals, or joints",
+      "White/charred skin (full thickness)",
+      "Chemical or electrical cause",
+      "Inhalation injury or smoke exposure"
+    ],
+    "recommended_care": "Cool running water 20 minutes. Emergency care for any red flag. Never apply ice, butter, or creams.",
+    "notes": "Electrical and chemical burns need hospital assessment even if skin looks minor."
+  },
+  "mental_health_crisis": {
+    "canonical_name": "Mental health crisis",
+    "aliases": ["suicidal", "self harm", "want to die", "hurting myself", "mental health crisis"],
+    "default_severity": "emergency",
+    "red_flags": [
+      "Expressed intent or plan for self-harm",
+      "Access to means",
+      "Recent attempt",
+      "Severe agitation or psychosis"
+    ],
+    "recommended_care": "Do not leave the person alone. Call emergency services or crisis helpline immediately. Remove access to means.",
+    "notes": "Take every mention seriously. Listen without judgment while arranging help."
+  },
+  "minor_wound": {
+    "canonical_name": "Minor wound",
+    "aliases": ["cut", "scrape", "minor wound", "small bleeding", "cut finger", "finger cut", "cut my finger"],
+    "default_severity": "non_urgent",
+    "red_flags": [
+      "Wound deeper than 1cm or gaping",
+      "Bleeding not controlled after 10 min pressure",
+      "Animal or human bite",
+      "Dirty wound with unknown tetanus status",
+      "Signs of infection: spreading redness, pus, fever"
+    ],
+    "recommended_care": "Clean with water, apply pressure and dressing. Doctor review if red flags or tetanus booster needed.",
+    "notes": "Tetanus booster recommended if >5 years since last dose for dirty wounds."
+  }
+}
